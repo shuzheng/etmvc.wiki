@@ -1,21 +1,3 @@
-# etmvc
-一个简易高效的web开发框架
-
-  etmvc是基于Java技术，为WEB开发提供的一套简易MVC框架。
-  简易但不简单，其设计和实现借鉴业界众多的优秀框架，如struts,spring mvc,ror,grails等， 力图为Java开发人员提供一套高效的开发框架。
-
-* 基于java技术开发，继承其强大、稳定、安全、高效、跨平台等多方面的优点
-* 约定优于配置，免除开发过程中的配置之苦
-* 具有良好的自我扩展能力
-* 易于同spring等IOC框架进行集成
-* 从实用的角度出发，精益求精，从实际开发经验中提取有用的模型
-* 设计专门同EXTJS等框架进行整合的机制
-
-## 下载
-  [etmvc-1.0.1-bin.rar](http://shuzheng.github.io/etmvc/Download/etmvc-1.0.1-bin.rar)
-  
-  **SHA1 Checksum:**2188ae15741e4148423d04626f2589b312c3698a
-
 ## 使用教程
 
 * [etmvc框架介绍](https://github.com/shuzheng/etmvc/blob/master/Wiki/about.md)
